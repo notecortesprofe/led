@@ -1,0 +1,6 @@
+{
+  "name": "Letrero LED",
+  "description": "Una aplicación para conciertos con un panel LED deslizante personalizable en tiempo real, que permite configurar texto, velocidad de desplazamiento, colores de fondo y texto, efectos de parpadeo y un filtro de matriz de leds físico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
